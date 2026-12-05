@@ -48,7 +48,7 @@ with final.haskell.lib;
                 final.git
               ];
               testToolDepends = (old.testToolDepends or [ ]) ++ [
-                final.feedback
+                self.feedback
               ];
             }));
         }
