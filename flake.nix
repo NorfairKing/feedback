@@ -71,6 +71,9 @@
           name = "test-coverage-report";
           coverables = [ "feedback" ];
           coverage = [ "feedback-test-harness" ];
+          # Fails when the tests run an uninstrumented build of feedback,
+          # which covers nothing.
+          threshold = 10;
         };
         weeder-check = pkgs.weeder-nix.makeWeederCheck {
           weederToml = ./weeder.toml;
