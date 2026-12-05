@@ -51,7 +51,7 @@ startingLines RunSettings {..} =
               " ",
               chunk $ T.pack $ fromAbsDir workdir
             ]
-            | workdir <- maybeToList runSettingWorkingDir
+          | workdir <- maybeToList runSettingWorkingDir
           ],
           if null runSettingExtraEnv
             then []

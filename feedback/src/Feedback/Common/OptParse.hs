@@ -233,8 +233,7 @@ instance HasCodec FilterConfiguration where
   codec =
     named
       "FilterConfiguration"
-      ( object "FilterConfiguration" filterConfigurationObjectCodec
-      )
+      (object "FilterConfiguration" filterConfigurationObjectCodec)
       <??> filterConfigurationDocs
     where
       filterConfigurationDocs =

@@ -15,5 +15,5 @@ mkDerivation {
   doHaddock = false;
   homepage = "https://github.com/NorfairKing/feedback#readme";
   description = "Tests for 'feedback'";
-  license = lib.licenses.gpl3Only;
+  license = lib.meta.getLicenseFromSpdxId "GPL-3.0-only";
 }
